@@ -1,5 +1,5 @@
 {% set name = "resample" %}
-{% set version = "1.10.3" %}
+{% set version = "1.10.4" %}
 {% set python_min = "3.10" %}
 
 
@@ -8,8 +8,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/resample-{{ version }}.tar.gz
-  sha256: 56d98049e85da72de019872e5ecb17a15eef753917664f626c1787e30d8674be
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/resample-{{ version }}.tar.gz
+  sha256: 96c83d66c9730fbc97cb599bba159aa91eece82131a1e57434824b0106e14dc3
 
 build:
   noarch: python
